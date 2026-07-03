@@ -1,0 +1,181 @@
+[
+    {
+        "id": 1,
+        "title": "Pasta with tuna",
+        "cooked": false,
+        "liked": null,
+        "ingredients": [
+            {
+                "quantity": "200",
+                "unit": "g",
+                "item": "tuna"
+            },
+            {
+                "quantity": "100",
+                "unit": "g",
+                "item": "tomato"
+            },
+            {
+                "quantity": "100",
+                "unit": "g",
+                "item": "pasta"
+            }
+        ],
+        "steps": [
+            "mix everything.",
+            "cook in a pan."
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Classic Lasagna",
+        "cooked": false,
+        "liked": null,
+        "ingredients": [
+            {
+                "quantity": "500",
+                "unit": "g",
+                "item": "ground beef"
+            },
+            {
+                "quantity": "200",
+                "unit": "g",
+                "item": "lasagna sheets"
+            },
+            {
+                "quantity": "400",
+                "unit": "g",
+                "item": "tomato sauce"
+            },
+            {
+                "quantity": "100",
+                "unit": "g",
+                "item": "onion"
+            },
+            {
+                "quantity": "10",
+                "unit": "g",
+                "item": "garlic"
+            },
+            {
+                "quantity": "200",
+                "unit": "g",
+                "item": "ricotta cheese"
+            },
+            {
+                "quantity": "150",
+                "unit": "g",
+                "item": "mozzarella cheese"
+            },
+            {
+                "quantity": "50",
+                "unit": "g",
+                "item": "parmesan cheese"
+            },
+            {
+                "quantity": "10",
+                "unit": "ml",
+                "item": "olive oil"
+            },
+            {
+                "quantity": "5",
+                "unit": "g",
+                "item": "salt"
+            },
+            {
+                "quantity": "5",
+                "unit": "g",
+                "item": "black pepper"
+            },
+            {
+                "quantity": "5",
+                "unit": "g",
+                "item": "dried oregano"
+            },
+            {
+                "quantity": "5",
+                "unit": "g",
+                "item": "dried basil"
+            },
+            {
+                "quantity": "200",
+                "unit": "ml",
+                "item": "milk"
+            },
+            {
+                "quantity": "30",
+                "unit": "g",
+                "item": "butter"
+            },
+            {
+                "quantity": "30",
+                "unit": "g",
+                "item": "flour"
+            }
+        ],
+        "steps": [
+            "chop the onion and garlic finely.",
+            "heat olive oil in a large pan.",
+            "add onion and cook until soft.",
+            "add garlic and cook for another minute.",
+            "add ground beef and cook until browned.",
+            "season with salt, pepper, oregano, and basil.",
+            "pour in the tomato sauce and simmer for 20 minutes.",
+            "in a separate pan, melt butter.",
+            "add flour and stir continuously for 2 minutes.",
+            "slowly add milk while stirring to create a smooth sauce.",
+            "cook until the sauce thickens.",
+            "preheat the oven to 180 c.",
+            "boil lasagna sheets according to package"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Spaghetti Bolognese",
+        "cooked": true,
+        "liked": true,
+        "ingredients": [
+            {
+                "quantity": "200",
+                "unit": "g",
+                "item": "spaghetti"
+            },
+            {
+                "quantity": "2",
+                "unit": "tbsp",
+                "item": "olive oil"
+            },
+            {
+                "quantity": "1",
+                "unit": "",
+                "item": "onion, finely chopped"
+            }
+        ],
+        "steps": [
+            "Fill a large pot with water and salt.",
+            "Add a pinch of salt and cook the spaghetti according to package instructions."
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Boiled eggs",
+        "cooked": false,
+        "liked": null,
+        "ingredients": [
+            {
+                "quantity": "2",
+                "unit": "",
+                "item": "eggs"
+            },
+            {
+                "quantity": "500",
+                "unit": "ml",
+                "item": "water"
+            }
+        ],
+        "steps": [
+            "boild water",
+            "put the eggs"
+        ]
+    }
+]
